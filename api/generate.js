@@ -1,4 +1,4 @@
-export const config = {
+export const config = { 
   runtime: 'edge',
   regions: ['iad1'], // 美國東部地區，Gemini API支援
 };
